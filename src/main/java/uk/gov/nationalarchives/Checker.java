@@ -1,4 +1,4 @@
-package org.example;
+package uk.gov.nationalarchives;
 
 import org.apache.commons.io.output.NullOutputStream;
 import org.apache.pdfbox.io.RandomAccessReadBufferedFile;
